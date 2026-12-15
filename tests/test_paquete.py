@@ -43,7 +43,9 @@ class Paquete(unittest.TestCase):
                 self.assertTrue(path.is_relative_to(ROOT) and path.is_file(),(f.name,url))
                 if anchor and path.suffix == ".md":
                     heads = re.findall(r"(?m)^#+\s+(.+)$",read(path))
-                    self.assertIn(anchor,[re.sub(r"[^\w -]", "", x.lower()).replace(" ","-") for x in heads], (f.name,url))
+                    # GitHub conserva el selector de presentación U+FE0F en las anclas.
+                    anchors = [re.sub(r"[^\w \ufe0f-]", "", x.lower()).replace(" ", "-") for x in heads]
+                    self.assertIn(anchor, anchors, (f.name, url))
 
     def test_contratos(self):
         suite = json.loads(read(ROOT/"evals/evals.json"))

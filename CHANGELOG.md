@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## [1.4.1] - 2026-12-15
+
+- 📥 Corregimos el acceso a «Instalar» en GitHub. El encabezado anterior generaba un carácter invisible en el enlace.
+- 📱 Agrupamos cada ícono con su texto en pantallas chicas.
+- 🧪 La prueba de enlaces ahora tiene en cuenta el selector de presentación de los emojis que conserva GitHub.
+
 ## [1.4.0] - 2026-12-15
 
 - 🔁 Retomá el trabajo en otra IA con una ficha de contexto, decisiones, evidencia y próxima prueba.

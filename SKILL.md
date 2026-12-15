@@ -6,7 +6,7 @@ description: >-
   componentes, diagramas, animaciones, marketing, enlaces UTM y repositorios visuales.
 metadata:
   author: ARG-NILLS
-  version: "1.4.0"
+  version: "1.4.1"
 ---
 
 # Visual Craft Workflow

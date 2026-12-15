@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://agentskills.io/specification"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-6352CB?style=for-the-badge" alt="Formato Agent Skills"></a>
-  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/tag/v1.4.0"><img src="https://img.shields.io/badge/Versi%C3%B3n-v1.4.0-146B9F?style=for-the-badge" alt="Versión 1.4.0"></a>
+  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/tag/v1.4.1"><img src="https://img.shields.io/badge/Versi%C3%B3n-v1.4.1-146B9F?style=for-the-badge" alt="Versión 1.4.1"></a>
   <a href="workflow.json"><img src="https://img.shields.io/badge/Recorridos-12-6848B8?style=for-the-badge" alt="12 recorridos"></a>
   <a href="#-guías"><img src="https://img.shields.io/badge/Gu%C3%ADas-8-007C73?style=for-the-badge" alt="8 guías"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licencia-MIT-946005?style=for-the-badge" alt="Licencia MIT"></a>
@@ -16,10 +16,10 @@
 Conservá la marca y las tecnologías del proyecto, incluso cuando cambiás de modelo.</p>
 
 <p align="center">
-  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/latest/download/Visual-Craft-Workflow-para-chat.md"><strong>💬 Usar en un chat</strong></a> ·
-  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/latest/download/visual-craft-workflow.zip"><strong>📦 Descargar ZIP</strong></a> ·
-  <a href="#-instalación"><strong>⚙️ Instalar</strong></a> ·
-  <a href="#-flujo-adaptable"><strong>▶️ Ver demo</strong></a>
+  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/latest/download/Visual-Craft-Workflow-para-chat.md"><strong>💬&nbsp;Usar&nbsp;en&nbsp;un&nbsp;chat</strong></a> ·
+  <a href="https://github.com/ARG-NILLS/visual-craft-workflow/releases/latest/download/visual-craft-workflow.zip"><strong>📦&nbsp;Descargar&nbsp;ZIP</strong></a> ·
+  <a href="#-instalación"><strong>⚙️&nbsp;Instalar</strong></a> ·
+  <a href="#-flujo-adaptable"><strong>▶️&nbsp;Ver&nbsp;demo</strong></a>
 </p>
 
 ## 🚀 Probalo en un minuto
@@ -77,7 +77,7 @@ La animación muestra una selección de recorridos. El archivo de rutas contiene
 
 </details>
 
-## ⚙️ Instalación
+## 📥 Instalación
 
 Podés usar la edición de chat sin instalar programas. Para un agente que admita [Agent Skills](https://agentskills.io/specification), descomprimí el [ZIP](https://github.com/ARG-NILLS/visual-craft-workflow/releases/latest/download/visual-craft-workflow.zip) y conservá la carpeta `visual-craft-workflow` con su [SKILL.md](SKILL.md) y las referencias.
 
