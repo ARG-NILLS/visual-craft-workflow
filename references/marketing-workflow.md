@@ -36,12 +36,14 @@ Usá UTMs cuando el objetivo incluya identificar tráfico de campañas externas 
 
 1. Revisá la convención de nombres, la plataforma de analítica, el etiquetado automático, las redirecciones y los parámetros que el destino ya utiliza. Conservá la convención existente.
 2. Para etiquetado manual, definí `utm_source`, `utm_medium` y `utm_campaign`. Agregá `utm_id` si hay un identificador estable; `utm_content` para distinguir piezas o ubicaciones; y `utm_term` para términos de campañas pagas cuando corresponda.
-3. Usá valores consistentes y en minúsculas. Los valores UTM distinguen mayúsculas de minúsculas y las variantes pueden fragmentar los informes.
-4. Conservá parámetros existentes, evitá claves duplicadas y verificá que redirecciones no eliminen los datos. Alineá `utm_medium` con la clasificación de canales de la herramienta configurada.
+3. Para una convención nueva, preferí minúsculas. Si hay campañas activas, conservá las mayúsculas de los valores históricos. Acordá y documentá cualquier migración. Los valores UTM distinguen mayúsculas de minúsculas y las variantes pueden fragmentar los informes.
+4. Conservá parámetros existentes, codificación y fragmento. Colocá la consulta antes de `#`. Si una clave ya tiene otro valor, explicá el conflicto antes de sobrescribirla. Evitá duplicados y comprobá las redirecciones. Alineá `utm_medium` con la clasificación de canales de la herramienta configurada.
 5. No uses UTMs para medir clics internos de navegación. Usá eventos o mecanismos de medición ya definidos por el proyecto.
 6. No incluyas nombres, correos, teléfonos, identificadores personales, datos sensibles ni secretos en parámetros UTM.
 
-Ejemplo ilustrativo: `https://ejemplo.com/servicios?utm_source=instagram&utm_medium=paid_social&utm_campaign=lanzamiento-2026&utm_content=video-a`.
+Ejemplo ilustrativo: `https://example.com/servicios?utm_source=instagram&utm_medium=paid_social&utm_campaign=lanzamiento-2026&utm_content=video-a`.
+
+Ejemplo con campaña activa. Para `https://example.com/demo?plan=pro&utm_campaign=DemoSur#agenda`, mantené `DemoSur`. Si corresponden los otros dos valores, el enlace queda `https://example.com/demo?plan=pro&utm_campaign=DemoSur&utm_source=boletin&utm_medium=email#agenda`. La recepción queda pendiente hasta observarla.
 
 Registrá enlace de origen, destino final y evento esperado. Si existe un entorno de prueba y tenés permiso, recorré el enlace desde el canal o un contexto limpio hasta la acción de prueba.
 

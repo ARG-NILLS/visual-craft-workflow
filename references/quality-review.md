@@ -29,6 +29,13 @@ Revisá rutas, componentes, instrucciones del proyecto, plataformas objetivo, re
 7. Para un recorrido crítico, comprobá cada paso en orden y el resultado observable. Si usás una captura de referencia o un fixture, registrá su versión, tamaño, tema y estado. Verificá con teclado y tecnología de asistencia cuando la comprobación lo requiera.
 8. Corregí solo lo autorizado. Repetí la comprobación afectada y revisá posibles regresiones cercanas.
 
+### Casos que suelen escapar a una captura
+
+- Con renderizado del servidor, abrí una ruta directamente. Revisá errores de hidratación y confirmá que el primer control responda luego de cargar. Repetí con el efecto decorativo bloqueado.
+- Para formularios, usá una entrada vacía y otra al límite real del producto. Verificá el anuncio de error, la conservación de valores y la recuperación con teclado.
+- Si se admiten varios idiomas o direcciones de escritura, usá cadenas reales. Verificá el orden, los iconos que comunican dirección y los recortes en una pantalla angosta.
+- En una comparación, registrá la misma ruta, revisión, ancho, estado y contenido. Mantené separadas una falla funcional, una preferencia visual y una hipótesis comercial.
+
 ## Entregable
 
 Presentá alcance, entorno, controles revisados, hallazgos ordenados por prioridad y brechas de cobertura. Cada hallazgo incluirá ubicación, estado, evidencia observada, impacto y corrección concreta.

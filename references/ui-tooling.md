@@ -25,6 +25,12 @@ Si el proyecto ya usa React, compará las variantes del componente con el lengua
 
 Para un menú flotante, anclá el panel al control que lo abre. Probalo cerca del borde inferior, con zoom y con una lista larga. Al cerrar con Escape, verificá que el foco vuelva al disparador y que Tab deje de entrar al panel oculto.
 
+### Según la plataforma
+
+- Si un componente crece con cada combinación de opciones, distinguí estado compartido y piezas intercambiables. Probá una variante existente antes de modificar su contrato. Confirmá la versión del framework y preservá llamadas anteriores.
+- En móvil nativo, revisá áreas seguras, teclado virtual, tamaño de texto, filas largas, navegación hacia atrás y reanudación. Observá listas y gestos en un dispositivo objetivo. Una ventana web angosta no acredita comportamiento nativo.
+- Cuando falte acceso al archivo de diseño, trabajá con estados observables. No atribuyas al archivo medidas o componentes que no pudiste consultar.
+
 ## Entregable
 
 Indicá la brecha que se resuelve, la opción elegida, el costo y la licencia comprobados, y el comportamiento que se validó. Si no agregaste nada, no lo presentes como una integración realizada.
@@ -32,3 +38,5 @@ Indicá la brecha que se resuelve, la opción elegida, el costo y la licencia co
 ## Comprobaciones
 
 Confirmá que la API exista en la versión objetivo, que las dependencias y licencias estén claras, que los controles funcionen sin puntero y que el efecto tenga una alternativa aceptable. La revisión del código fuente no prueba el comportamiento renderizado.
+
+**Diálogo modal.** Al abrir, ubicar el foco dentro del diálogo y dejar el fondo inactivo. Probar Tab y Mayús + Tab en ambos extremos y Escape. Devolver el foco al invocador solo al cierre definitivo. Una reapertura cancela el cierre pendiente.

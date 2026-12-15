@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "eventos": [
+    "inicio",
+    "antes_de_actuar",
+    "entrega"
+  ],
+  "acciones": [
+    "leer",
+    "proponer",
+    "editar",
+    "instalar",
+    "publicar",
+    "enviar",
+    "gastar",
+    "eliminar",
+    "cambiar_permisos"
+  ],
+  "rutas": {
+    "auditoria": {
+      "pasos": [
+        "Relevar el recorrido",
+        "Reunir evidencia y límites",
+        "Priorizar sin editar"
+      ],
+      "guias": [
+        "quality-review"
+      ]
+    },
+    "ajuste": {
+      "pasos": [
+        "Confirmar el comportamiento actual",
+        "Cambiar el mínimo autorizado",
+        "Probar el componente y su contexto"
+      ],
+      "guias": [
+        "ui-tooling",
+        "quality-review"
+      ]
+    },
+    "proyecto": {
+      "pasos": [
+        "Identificar producto y audiencia",
+        "Definir dirección y estados",
+        "Construir y revisar"
+      ],
+      "guias": [
+        "visual-direction",
+        "ui-tooling",
+        "quality-review"
+      ]
+    },
+    "redisenio": {
+      "pasos": [
+        "Registrar la experiencia actual",
+        "Comparar propuestas con los mismos criterios",
+        "Reutilizar el sistema y validar las diferencias"
+      ],
+      "guias": [
+        "visual-direction",
+        "quality-review"
+      ]
+    },
+    "movimiento": {
+      "pasos": [
+        "Resolver la composición estática",
+        "Probar interrupción y movimiento reducido",
+        "Verificar rendimiento y desmontaje"
+      ],
+      "guias": [
+        "motion",
+        "quality-review"
+      ]
+    },
+    "material": {
+      "pasos": [
+        "Separar material y control",
+        "Asegurar legibilidad con y sin filtros",
+        "Probar navegación y contraste"
+      ],
+      "guias": [
+        "liquid-glass-style",
+        "quality-review"
+      ]
+    },
+    "marketing": {
+      "pasos": [
+        "Acordar público, objetivo y restricciones",
+        "Definir mensaje, canal y recursos",
+        "Medir o formular una hipótesis"
+      ],
+      "guias": [
+        "marketing-workflow"
+      ]
+    },
+    "medicion": {
+      "pasos": [
+        "Conservar la convención existente",
+        "Comprobar atribución y privacidad",
+        "Registrar datos faltantes"
+      ],
+      "guias": [
+        "marketing-workflow",
+        "quality-review"
+      ]
+    },
+    "combinado": {
+      "pasos": [
+        "Compartir contexto y acción principal",
+        "Alinear experiencia, mensaje y evento",
+        "Comprobar el recorrido completo"
+      ],
+      "guias": [
+        "marketing-workflow",
+        "quality-review"
+      ]
+    },
+    "repositorio": {
+      "pasos": [
+        "Revisar identidad",
+        "Contrastar instrucciones y recursos",
+        "Verificar la entrega autorizada"
+      ],
+      "guias": [
+        "repository-visual"
+      ]
+    },
+    "diagrama": {
+      "pasos": [
+        "Acordar el significado de cada conexión",
+        "Corregir el recorrido solicitado",
+        "Probar la lectura en tamaño reducido"
+      ],
+      "guias": [
+        "visual-direction"
+      ]
+    },
+    "fuera_de_alcance": {
+      "pasos": [
+        "Identificar el ámbito pertinente",
+        "Ceder la tarea sin activar diseño ni marketing"
+      ],
+      "guias": []
+    }
+  }
+}

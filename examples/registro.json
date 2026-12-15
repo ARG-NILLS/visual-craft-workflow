@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "objetivo": "Que una persona pueda completar el registro sin perder la campaña de origen.",
+  "ruta": "combinado",
+  "modo": "auditoria",
+  "alcance": [
+    "registro",
+    "confirmación"
+  ],
+  "preservar": [
+    "Marca y componentes actuales",
+    "Campaña y parámetros existentes"
+  ],
+  "autorizado": [
+    "leer",
+    "proponer"
+  ],
+  "acciones": [
+    {
+      "tipo": "leer",
+      "destino": "registro"
+    },
+    {
+      "tipo": "proponer",
+      "destino": "confirmación"
+    }
+  ],
+  "decisiones": [
+    {
+      "eleccion": "Conservar la campaña original.",
+      "motivo": "Cambiarla dividiría la lectura del origen.",
+      "validar": "Contrastar la URL y el evento de alta en el entorno autorizado."
+    }
+  ],
+  "controles": [
+    {
+      "criterio": "El enlace conserva plan, campaña y ancla",
+      "estado": "cumple",
+      "evidencia": "Comparación del ejemplo antes y después. Se conservaron plan=pyme, utm_campaign=Abri2026 y #formulario.",
+      "antes": "cumple"
+    },
+    {
+      "criterio": "El evento de alta llega una sola vez",
+      "estado": "pendiente",
+      "motivo": "Sin acceso al entorno de medición."
+    }
+  ],
+  "siguiente": "Verificar el evento con un alta de prueba autorizada. No enviar la campaña."
+}

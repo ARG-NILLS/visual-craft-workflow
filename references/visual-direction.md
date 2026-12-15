@@ -2,7 +2,7 @@
 
 ## Activación
 
-Usá esta referencia para proyectos nuevos, rediseños amplios, piezas de marca o cuando la composición actual no comunica bien. Omitila en ajustes puntuales y auditorías de solo lectura que no pidan una propuesta visual.
+Usá esta referencia para proyectos nuevos, rediseños amplios, piezas de marca o cuando la composición actual no comunica bien. Si te piden corregir un diagrama, usá solo el apartado «Elegir cómo explicar un recorrido». Para el resto, omitila en ajustes puntuales y auditorías de solo lectura que no pidan una propuesta visual.
 
 ## Insumos
 
@@ -27,6 +27,10 @@ Si el entorno ofrece búsqueda o captura visual autorizada, usala para investiga
 
 Usá un diagrama cuando importe el orden, una decisión o la relación entre partes. Por ejemplo, para explicar un alta con verificación de correo, ubicá la bifurcación en el paso que comprueba el enlace y rotulá las salidas «vigente» y «vencido». Para comparar atributos de planes, preferí una tabla. Reutilizá los colores del proyecto y comprobá que el recorrido se entienda también por sus rótulos y que se lea en móvil.
 
+### Documentar decisiones
+
+Si te pidieron documentar el diseño, buscá primero la guía existente y comprobá tokens contra componentes utilizados en más de una pantalla. Separá las decisiones vigentes de las propuestas. Para color, evaluá el resultado renderizado en cada fondo y estado, incluso cuando uses escalas perceptuales. Registrá excepciones con un ejemplo. Creá un documento nuevo solo si corresponde al pedido y falta una fuente equivalente.
+
 ## Entregable
 
 Dejá una dirección breve con concepto, jerarquía, elementos que se conservan, cambios solicitados, materiales disponibles o faltantes y criterios de aceptación. Para un cambio puntual, especificá solo el área afectada.
@@ -34,3 +38,5 @@ Dejá una dirección breve con concepto, jerarquía, elementos que se conservan,
 ## Comprobaciones
 
 Verificá que la propuesta responda al brief, se distinga del contenido genérico, use materiales con derechos claros y conserve los hechos del producto. Comprobá composición, contraste y legibilidad en los tamaños y estados pertinentes. Si no se pudo ver el resultado renderizado, decilo.
+
+Antes de modificar una flecha, confirmá el paso de origen, la condición de la rama y el destino real. Si falta el destino, pedilo.

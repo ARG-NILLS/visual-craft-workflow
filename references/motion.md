@@ -23,6 +23,10 @@ Identificá propósito, elemento, evento que inicia el movimiento, estado inicia
 
 Abrí un panel, cerralo antes de que termine la entrada y volvé a abrirlo. La transición debe continuar desde su posición visible y terminar en el estado de la última acción. Revisá que un callback anterior no vuelva a ocultarlo y que el texto conserve sus proporciones. Si hay tirones al desplazar el puntero, medí el costo antes de modificar el efecto.
 
+### Rendimiento y origen
+
+Si aparece un tirón, reproducí el gesto y registrá el tramo problemático. Separá tiempo de código, recálculo de geometría, pintura y composición. Cambiá una causa por vez y medí de nuevo en condiciones comparables. En un diseño externo, distinguí los tiempos observados de los propuestos. Si se pierde acceso a la referencia, preservá los estados finales y explicitá qué falta confirmar.
+
 ## Entregable
 
 Documentá propósito, disparador, estados, ritmo, interrupción, adaptación, comportamiento con movimiento reducido, dependencia y comprobaciones pendientes.
@@ -34,3 +38,5 @@ Probá inicio, final, interrupción, cambio de ruta y desmontaje cuando correspo
 ## Fuentes oficiales
 
 Si el proyecto ya usa GSAP, consultá su [guía para React](https://gsap.com/resources/React/) para ciclo de vida y limpieza, y la [documentación de consultas de medios](https://gsap.com/docs/v3/GSAP/gsap.matchMedia%28%29/) para adaptar animaciones a viewport y movimiento reducido. Revisá también sus [términos de licencia vigentes](https://webflow.com/legal/product-terms); la licencia de esta skill no los reemplaza.
+
+Probá abrir, cerrar y volver a abrir durante la transición. Repetí con movimiento reducido, sin esperar un evento de fin. Ningún cierre pendiente debe ocultar el diálogo reabierto ni robarle el foco.

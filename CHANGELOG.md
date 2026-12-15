@@ -1,6 +1,14 @@
 # Historial de cambios
 
-> Registro de cambios publicados y mejoras en preparación.
+## [1.4.0] - 2026-12-15
+
+- 🔁 Retomá el trabajo en otra IA con una ficha de contexto, decisiones, evidencia y próxima prueba.
+- 📦 Descargá una edición para chat o el paquete completo con ocho guías y doce recorridos.
+- 🛡️ Revisá el alcance al iniciar, antes de actuar y al entregar. El validador opcional detecta acciones fuera de alcance y regresiones declaradas.
+- 📱 Compará el comportamiento en móvil, la carga inicial y el movimiento reducido sin duplicar componentes.
+- 📊 Conservá los parámetros y el destino de una campaña al preparar enlaces UTM.
+- 🎬 Consultá el diagrama estático, desplegá la vista previa animada o descargá el ejemplo en 4K.
+- 🧪 Probá el ejemplo local y usá los 16 escenarios para evaluar respuestas de distintos modelos.
 
 ## [1.3.1] - 2026-11-24
 
